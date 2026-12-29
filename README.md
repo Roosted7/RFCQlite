@@ -1,7 +1,7 @@
-# RFSuper
+# RFCQlite
 
-**See and use what the Qualcomm modem in your phone can do.**
+**See, understand and use what the Qualcomm modem in your phone can do.**
 
-As shown at 40C3 in *Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities*, on a phone of 488 euros. An ode to [QCSuper](https://github.com/P1sec/QCSuper).
+As shown at 40C3 in *Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities*, on a phone of 488 euros. With RFSuper, its app, an ode to [QCSuper](https://github.com/P1sec/QCSuper).
 
 The code comes here soon. ⭐ Star it, and you'll find it back.
